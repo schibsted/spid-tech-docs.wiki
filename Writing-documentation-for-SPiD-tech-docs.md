@@ -16,7 +16,7 @@ The data for these pages is pulled from the API itself, and merged with examples
 
 ### How do I ...
 
-- [add a new endpoint?](add-a-new-endpoint)
+- [... add a new endpoint?](add-a-new-endpoint)
 
 ### Troubleshooting
 
