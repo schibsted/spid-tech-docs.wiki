@@ -6,9 +6,9 @@ This wiki contains the information you need to keep our documentation up to spee
 
 ### How do I ...
 
-- [... edit an article?](edit-an-article)
-- [... add a new endpoint?](add-a-new-endpoint)
+- [... edit an article?](How-do-I-edit-an-article%3F)
+- [... add a new endpoint?](How-do-I-add-a-new-endpoint?)
 
 ### Troubleshooting
 
-- [There's a really messy stack trace on my screen!](stacktrace-navigation)
+- [There's a really messy stack trace on my screen!](Stacktrace-navigation)
