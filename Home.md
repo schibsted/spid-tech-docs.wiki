@@ -1,5 +1,7 @@
 This wiki contains the information you need to keep our documentation up to speed.
 
+**WORK IN PROGRESS**
+
 ### How do I ...
 
 - [... edit an article?](How-do-I-edit-an-article%3F)
