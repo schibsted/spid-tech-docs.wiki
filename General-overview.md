@@ -14,6 +14,8 @@ Data for the docs is pulled from several sources:
 - **The tech-docs repo**: Contains additional information about endpoints, types and articles.
 - **The working examples**: Snippets of code is extracted from the full examples, and used in the guides.
 
+All this information is merged together and used as a basis for building the tech-docs site. 
+
 ## Writing documentation
 
 Documentation is stored in two main formats:
