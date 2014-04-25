@@ -6,7 +6,13 @@ The SPiD technical documentation consists of:
 
 As well as article pages on different topics.
 
-The data for these pages is pulled from the API itself, and merged with examples and metadata that is stored in this repository.
+## Building blocks
+
+Data for the docs is pulled from several sources:
+
+- **The API itself**: The routes-file (via the `/endpoints` endpoint) is used to build the comprehensive API endpoints list.
+- **The tech-docs repo**: Contains additional information about endpoints, types and articles.
+- **The working examples**: Snippets of code is extracted from the full examples, and used in the guides.
 
 ## Writing documentation
 
