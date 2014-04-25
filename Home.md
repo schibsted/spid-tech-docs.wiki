@@ -6,6 +6,7 @@ This wiki contains the information you need to keep our documentation up to spee
 
 ### How do I ...
 
+- [... edit an article?](edit-an-article)
 - [... add a new endpoint?](add-a-new-endpoint)
 
 ### Troubleshooting
