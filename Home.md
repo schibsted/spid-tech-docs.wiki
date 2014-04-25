@@ -1,6 +1,4 @@
-This wiki contains the information you need to keep our documentation up to speed.
-
-**WORK IN PROGRESS**
+This wiki contains the information you need to keep our documentation up to speed. Or it will be, once it's done.
 
 ### How do I ...
 
