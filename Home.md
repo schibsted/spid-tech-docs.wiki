@@ -9,9 +9,13 @@ This wiki contains the information you need to keep our documentation up to spee
 
 - [There's a really messy stack trace on my screen!](Stacktrace-navigation)
 
+#### What does this error message mean?
+
+- [Value does not match schema: ...](Value-does-not-match-schema)
+
 ### Knowledge base
 
-- [General overview](general-overview)
+- [General overview](General-overview)
 - [Running tech-docs locally](https://github.com/spid-tech-docs/spid-tech-docs#up-and-running)
 - [Using git](http://rogerdudler.github.io/git-guide/)
-- [Article pages](article-pages)
+- [Article pages](Article-pages)
