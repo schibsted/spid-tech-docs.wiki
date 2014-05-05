@@ -7,3 +7,13 @@ Value does not match schema: {:articles {"/implementing-sso.md" {:sidebar disall
 ```
 
 The article found in `/implementing-sso.md` contains a `:sidebar` field which is unexpected. Looking at [the article pages](Article-pages), we can surmise that it should have been `:aside`.
+
+```clj
+Value does not match schema: {:example-params {"amount" (not (instance? java.lang.String 99))}}
+```
+
+There's something wrong with the example parameters, found in `resources/example-params.edn`. We can see that `"amount"` is not a String like it should be, but it is instead the number `99`. 
+
+### So, how do I know where to fix these things?
+
+You can read up on the data sources in the [general overview](General-overview). If you want to dig deeper, take a look at the `load-content` function in `src/spid_docs/content.clj`.
