@@ -10,7 +10,7 @@ The values in `example-params.edn` is used to generate example request code. It 
 Map<String, String> params = new HashMap<>() {{
     put("amount", "99");,
     put("orderItemId", "43");,
-    put("description", "???");
+    put("description", "Some information");
 }};
 
 String responseJSON = sppClient.
