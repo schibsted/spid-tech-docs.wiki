@@ -9,7 +9,8 @@ They look like this:
 
 :body
 
-The text for the body goes here. It is parsed as markdown, so you can have **bold** and [links](/).
+The text for the body goes here. It is parsed as markdown, so you
+can have **bold** and [links](/).
 
 :aside
 
