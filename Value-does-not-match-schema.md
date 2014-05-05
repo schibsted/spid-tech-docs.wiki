@@ -16,9 +16,9 @@ There's something wrong with the example parameters, found in `resources/example
 
 #### So, how do I know where to fix these things?
 
-You can read up on the data sources in the [general overview](General-overview). If you want to dig deeper, take a look at the `load-content` function in `src/spid_docs/content.clj`. You'll notice that the first keyword in the error message corresponds to a keyword in the map returned by that function.
+You can read up on the data sources in the [general overview](General-overview). If you want to dig deeper, take a look at the `load-content` function in [`src/spid_docs/content.clj`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/content.clj). You'll notice that the first keyword in the error message corresponds to a keyword in the map returned by that function.
 
 #### Can I look at what the schema should be somewhere?
 
-Yeah, it's all defined in `src/spid_docs/validate_raw.clj`. If you want to read more about this data format, check out [the Schema readme](https://github.com/prismatic/schema).
+Yeah, it's all defined in [`src/spid_docs/validate_raw.clj`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/validate_raw.clj). If you want to read more about this data format, check out [the Schema readme](https://github.com/prismatic/schema).
 
