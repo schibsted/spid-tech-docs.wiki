@@ -1,15 +1,15 @@
 This is a validation error. Before generating the site, we check that the data given matches our expectations, in an attempt at failing early instead of getting weird errors, and giving better error messages.
 
-Let's look at a few examples:
+Let's look at a few examples of `Value does not match schema:`
 
 ```clj
-Value does not match schema: {:articles {"/implementing-sso.md" {:sidebar disallowed-key}}}
+{:articles {"/implementing-sso.md" {:sidebar disallowed-key}}}
 ```
 
 The article found in `/implementing-sso.md` contains a `:sidebar` field which is unexpected. Looking at [the article pages](Article-pages), we can surmise that it should have been `:aside`.
 
 ```clj
-Value does not match schema: {:example-params {"amount" (not (instance? java.lang.String 99))}}
+{:example-params {"amount" (not (instance? java.lang.String 99))}}
 ```
 
 There's something wrong with the example parameters, found in `resources/example-params.edn`. We can see that `"amount"` is not a String like it should be, but it is instead the number `99`. 
