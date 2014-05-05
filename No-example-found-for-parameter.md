@@ -18,4 +18,4 @@ String responseJSON = sppClient.
     getResponseBody();
 ```
 
-It knows to set `amount` to `"99"` by looking it up in the `resources/example-params.edn` map. This error message tells you that a new, unknown field has been introduced, and it needs an example of a value.
+It knows to set `amount` to `99` by looking it up in the `resources/example-params.edn` map. This error message tells you that a new, unknown field has been introduced, and it needs an example of a value.
