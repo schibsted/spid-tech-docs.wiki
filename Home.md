@@ -13,5 +13,5 @@ This wiki contains the information you need to keep our documentation up to spee
 
 - [General overview](general-overview)
 - [Running tech-docs locally](https://github.com/spid-tech-docs/spid-tech-docs#up-and-running)
-- [Using git](using-git)
+- [Using git](http://rogerdudler.github.io/git-guide/)
 - [Article pages](article-pages)
