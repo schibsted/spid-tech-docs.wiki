@@ -12,6 +12,11 @@ This wiki contains the information you need to keep our documentation up to spee
 ##### What does this error message mean?
 
 - [Value does not match schema: ...](Value-does-not-match-schema)
+- [No example found for parameter ...](No-example-found-for-parameter)
+- [... should contain only a single map](Should-contain-only-a-single-map)
+- [Attempted to render undefined type ...](Attempted-to-render-undefined-type)
+- [No example '...' found in ...](No-example-found)
+- [Sample response had unexpected response status](Sample-response-had-unexpected-response-status)
 
 ## Knowledge base
 
