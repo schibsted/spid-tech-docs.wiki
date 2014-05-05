@@ -1,6 +1,20 @@
-`.md` files in the directory `resources/articles` folder are turned into web pages with a URL
-corresponding to the filename. `resources/articles/getting-started.md` is turned
+`.md` files in the `resources/articles` folder are turned into web pages with a URL
+corresponding to the filename. So `resources/articles/getting-started.md` is turned
 into the page `/getting-started/`.
+
+They look like this:
+
+```md
+:title Getting started
+
+:body
+
+The text for the body goes here. It is parsed as markdown, so you can have **bold** and [links](/).
+
+:aside
+
+This is the sidebar contents. It is entirely optional. Also markdown.
+```
 
 These markdown files support a few custom extensions: tabs and example
 code. Details below.
