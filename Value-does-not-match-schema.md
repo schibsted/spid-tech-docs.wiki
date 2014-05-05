@@ -2,17 +2,23 @@ This is a validation error. Before generating the site, we check that the data g
 
 Let's look at a few examples of `Value does not match schema:`
 
-```clj
-{:articles {"/implementing-sso.md" {:sidebar disallowed-key}}}
-```
+* **Example 1**
+ 
+   ```clj
+  {:articles {"/implementing-sso.md" {:sidebar disallowed-key}}}
+  ```
 
-The article found in `/implementing-sso.md` contains a `:sidebar` field which is unexpected. Looking at [the article pages](Article-pages), we can surmise that it should have been `:aside`.
+  The article found in `/implementing-sso.md` contains a `:sidebar` field which is unexpected.
+  Looking at [the article pages](Article-pages), we can surmise that it should have been `:aside`.
 
-```clj
-{:example-params {"amount" (not (instance? java.lang.String 99))}}
-```
+* **Example 2**
 
-There's something wrong with the example parameters, found in `resources/example-params.edn`. We can see that `"amount"` is not a String like it should be, but it is instead the number `99`. 
+  ```clj
+  {:example-params {"amount" (not (instance? java.lang.String 99))}}
+  ```
+
+  There's something wrong with the example parameters. We can see that `"amount"` is not a
+  String like it should be, but it is instead the number `99`. 
 
 #### So, how do I know where to fix these things?
 
