@@ -5,4 +5,4 @@ Articles and guides are found in the `spid-tech-docs` repo. Let's say you want t
 - The article body and aside are written in [Markdown](http://daringfireball.net/projects/markdown/syntax).
 - Edit away!
 
-After you've made your changes, you should take a quick look [locally](running-locally), before [commiting and pushing](using-git).
+After you've made your changes, you should take a quick look [locally](https://github.com/spid-tech-docs/spid-tech-docs#up-and-running), before [commiting and pushing](using-git).
