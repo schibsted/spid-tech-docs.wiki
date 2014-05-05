@@ -14,11 +14,11 @@ The article found in `/implementing-sso.md` contains a `:sidebar` field which is
 
 There's something wrong with the example parameters, found in `resources/example-params.edn`. We can see that `"amount"` is not a String like it should be, but it is instead the number `99`. 
 
-### So, how do I know where to fix these things?
+#### So, how do I know where to fix these things?
 
 You can read up on the data sources in the [general overview](General-overview). If you want to dig deeper, take a look at the `load-content` function in `src/spid_docs/content.clj`. You'll notice that the first keyword in the error message corresponds to a keyword in the map returned by that function.
 
-### Can I look at what the schema should be somewhere?
+#### Can I look at what the schema should be somewhere?
 
 Yeah, it's all defined in `src/spid_docs/validate_raw.clj`. If you want to read more about this data format, check out [the Schema readme](https://github.com/prismatic/schema).
 
