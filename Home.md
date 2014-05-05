@@ -1,11 +1,11 @@
 This wiki contains the information you need to keep our documentation up to speed. Or it will be, once it's done.
 
-### How do I ...
+## How do I ...
 
 - [... edit an article?](How-do-I-edit-an-article%3F)
 - [... add a new endpoint?](How-do-I-add-a-new-endpoint%3F)
 
-### Troubleshooting
+## Troubleshooting
 
 - [There's a really messy stack trace on my screen!](Stacktrace-navigation)
 
@@ -13,7 +13,7 @@ This wiki contains the information you need to keep our documentation up to spee
 
 - [Value does not match schema: ...](Value-does-not-match-schema)
 
-### Knowledge base
+## Knowledge base
 
 - [General overview](General-overview)
 - [Running tech-docs locally](https://github.com/spid-tech-docs/spid-tech-docs#up-and-running)
