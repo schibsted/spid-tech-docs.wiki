@@ -9,7 +9,7 @@ This wiki contains the information you need to keep our documentation up to spee
 
 - [There's a really messy stack trace on my screen!](Stacktrace-navigation)
 
-#### What does this error message mean?
+##### What does this error message mean?
 
 - [Value does not match schema: ...](Value-does-not-match-schema)
 
