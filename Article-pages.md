@@ -4,7 +4,7 @@ into the page `/getting-started/`.
 
 They look like this:
 
-```md
+```markdown
 :title Getting started
 
 :body
