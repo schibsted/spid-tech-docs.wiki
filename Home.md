@@ -12,6 +12,6 @@ This wiki contains the information you need to keep our documentation up to spee
 ### Knowledge base
 
 - [General overview](general-overview)
-- [Running tech-docs locally](running-tech-docs-locally)
+- [Running tech-docs locally](https://github.com/spid-tech-docs/spid-tech-docs#up-and-running)
 - [Using git](using-git)
 - [Article pages](article-pages)
