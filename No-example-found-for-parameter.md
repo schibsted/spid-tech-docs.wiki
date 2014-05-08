@@ -4,7 +4,7 @@ This error may look like this:
 No example found for parameter 'amount'. Add it to resources/example-params.edn
 ```
 
-The values in `example-params.edn` is used to generate example request code. It might look something like this:
+The values in `example-params.edn` are used to generate example request code. It might look something like this:
 
 ```java
 Map<String, String> params = new HashMap<>() {{
