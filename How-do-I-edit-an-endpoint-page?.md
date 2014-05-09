@@ -2,7 +2,7 @@ The information presented on an endpoint page is taken from many sources. Here's
 
 [![](https://raw.githubusercontent.com/spid-tech-docs/spid-tech-docs/master/wiki/images/endpoint-data-sources.png)](https://raw.githubusercontent.com/spid-tech-docs/spid-tech-docs/master/wiki/images/endpoint-data-sources.png)
 
-- The routes file in the production code is the main source of information.
+- The routes file in the production code is the main source of information. Once the changes are on stage, run `lein import-endpoints`.
 - Most endpoints have their own files in [`resources/endpoints`](https://github.com/spid-tech-docs/spid-tech-docs/tree/master/resources/endpoints), with some extra information.
 - The general failure cases are listed in [`src/spid_docs/cultivate/endpoints.clj`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/cultivate/endpoints.clj)
 - Examples for parameters in the example code are found in [`resources/example-params.edn`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/resources/example-params.edn), but note that some endpoints have their own versions in their endpoint file.
