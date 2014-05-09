@@ -7,3 +7,5 @@ lein import-endpoints
 ```
 
 in the tech-docs repo.
+
+Once that is done tho, you might want to add more information. More information at [How do I edit an endpoint?](How-do-I-edit-an-endpoint-page%3F).
