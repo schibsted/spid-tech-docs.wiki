@@ -8,4 +8,4 @@ lein import-endpoints
 
 in the tech-docs repo.
 
-Once that is done tho, you might want to add more information. See [How do I edit an endpoint?](How-do-I-edit-an-endpoint-page%3F).
+Once that is done tho, you might want to add more information. See [How do I edit an endpoint page?](How-do-I-edit-an-endpoint-page%3F)
