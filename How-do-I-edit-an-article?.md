@@ -1,3 +1,13 @@
+The simplest way, especially if you haven't checked out the docs repo, is to use this link on the article page:
+
+![](https://raw.githubusercontent.com/spid-tech-docs/spid-tech-docs/master/wiki/images/help-us-improve.png)
+
+It'll take you to github, right into the editor.
+
+### I like editing files in my editor, thank you very much!
+
+All right! 
+
 Articles and guides are found in the `spid-tech-docs` repo. Let's say you want to edit the `/getting-started` guide:
 
 - Open the `spid-tech-docs/resources/articles` folder, and find `getting-started.md`
