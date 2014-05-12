@@ -16,7 +16,7 @@ This wiki contains the information you need to keep our documentation up to spee
 - [Value does not match schema: ...](Value-does-not-match-schema)
 - [No example found for parameter ...](No-example-found-for-parameter)
 - [Attempted to render undefined type ...](Attempted-to-render-undefined-type)
-- [No example '...' found in ...](No-example-found-in)
+- [No example '...' found in ...](No-example-...-found-in-...)
 - [Sample response had unexpected response status](Sample-response-had-unexpected-response-status)
 - [Map literal must contain an even number of forms](Map-literal-must-contain-an-even-number-of-forms)
 - [... should contain only a single map](Should-contain-only-a-single-map)
