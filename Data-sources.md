@@ -45,8 +45,8 @@ The `resources/` folder contains additional information used by tech-docs:
 
 - `resources/example-params.edn`
 
-  The code that generates example requests uses these values. For instance, the
-  `name` parameter should be set to `"John Doe"`
+  The code that generates example requests uses these values. It knows that a good example for the
+  `name` parameter is `"John Doe"`.
 
 - `resources/filters.edn`
 
