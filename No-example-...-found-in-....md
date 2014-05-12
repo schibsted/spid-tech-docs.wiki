@@ -4,7 +4,11 @@ This error complains that it can't find the correct snippet of code to include.
 
 Let's look at an example:
 
-`No example "Build login URL" found in "/login/src/main/java/no/spid/examples/LoginController.java"`
+```
+No example "Build login URL" found in "/login/src/main/java/no/spid/examples/LoginController.java"
+```
+
+This error comes from an article saying:
 
 ```html
 <spid-example lang="java" 
