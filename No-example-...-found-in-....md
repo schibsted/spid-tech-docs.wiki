@@ -29,4 +29,6 @@ public String getLoginURL() {
 /**/
 ```
 
-Adding the comment back in - or pointing the example to where the snippet now resides - would solve the problem.
+Adding the comments back in - or pointing the example to where the snippet now resides - would solve the problem. Note the `/**/` that ends the block.
+
+You'll find the example repositories in `resources/example-repos/` by language. Note that they are separate git repositories.
