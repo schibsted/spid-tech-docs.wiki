@@ -3,7 +3,7 @@ The list of endpoints is fetched from `/endpoints` in the API. So for simple end
 Once your new endpoint is in the routes-file and available on staging, run:
 
 ```text
-lein import-endpoints
+./import-endpoints.sh
 ```
 
 in the tech-docs repo.
