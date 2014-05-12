@@ -5,7 +5,7 @@ This wiki contains the information you need to keep our documentation up to spee
 - [... edit an article?](How-do-I-edit-an-article%3F)
 - [... edit an endpoint page?](How-do-I-edit-an-endpoint-page%3F)
 - [... add a new endpoint?](How-do-I-add-a-new-endpoint%3F)
-- [... add links to the "See also" section?](How-do-I-add-links-to-See-also)
+- [... add links to the "See also" section?](How-do-I-add-links-to-See-also%3F)
 
 ## Troubleshooting
 
