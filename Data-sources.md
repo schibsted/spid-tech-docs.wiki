@@ -24,7 +24,7 @@ The `resources/` folder contains additional information used by tech-docs:
 
 - `resources/articles/`
 
-  `.md` files in this folder are turned into web pages with a URL corresponding
+  Markdown files in this folder are turned into web pages with a URL corresponding
   to the filename. So `resources/articles/getting-started.md` is turned into the
   page `/getting-started/`.
 
