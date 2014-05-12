@@ -28,3 +28,4 @@ This wiki contains the information you need to keep our documentation up to spee
 - [Using git](http://rogerdudler.github.io/git-guide/)
 - [Article pages](Article-pages)
 - [Data sources](Data-sources)
+- [Type definitions](Type-definitions)
