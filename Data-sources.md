@@ -4,7 +4,7 @@ Data for the documentation site is pulled from several sources. Here's an overvi
 
 - **The routes-file** 
 
-  Running `./import-endpoints.sh` fetches data from the `/endpoints` endpoint from staging. This is then used
+  Running `./import-endpoints.sh` fetches data from `/endpoints` on staging. This is then used
   to build the comprehensive API endpoints list. 
 
 - **Each endpoint**
