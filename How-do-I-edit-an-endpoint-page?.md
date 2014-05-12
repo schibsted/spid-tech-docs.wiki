@@ -8,6 +8,6 @@ The information presented on an endpoint page is taken from many sources. Here's
 - Examples for parameters in the example code are found in [`resources/example-params.edn`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/resources/example-params.edn), but note that some endpoints have their own versions in their endpoint file.
 - Sample responses are fetched from the actual API, using the script in [`src/spid_docs/sample_responses/definitions.clj`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/sample_responses/definitions.clj)
 
-## Okay, so how do I ...
+### Okay, so how do I ...
 
 - [... add links to the "See also" section?](How-do-I-add-links-to-See-also%3F)
