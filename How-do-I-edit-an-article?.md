@@ -2,7 +2,7 @@ The simplest way, especially if you haven't checked out the docs repo, is to use
 
 ![](https://raw.githubusercontent.com/spid-tech-docs/spid-tech-docs/master/wiki/images/help-us-improve.png)
 
-It'll take you to github, right into the editor.
+It'll take you to github, right into their in-browser editor.
 
 ### I like editing files in my editor, thank you very much!
 
