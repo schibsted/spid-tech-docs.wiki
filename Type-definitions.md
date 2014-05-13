@@ -11,23 +11,45 @@ Each type has its own file in [`resources/types/`](https://github.com/spid-tech-
           {:name "formatted"  :type :string :description "Formatted full name, including all middle names, titles and suffixes as appropiate"}]}
 ```
 
-The `:id` is used for lookup, `:name` for presentation, and then there's the `:rendering`. It tells the docs-site how to display this type: as an `:object`, or as an `:enum`.
+The `:id` is used for lookup, `:name` for presentation, and then there's the `:rendering`. It tells the docs-site how to display this type:
 
-#### Rendering :object
+- `:object`
 
-An object has `:fields`, each with its own `:name`, `:type` and (optional) `:description`.
+  An object has `:fields`, each with its own `:name`, `:type` and (optional) `:description`.
 
-#### Rendering :enum
+- `:enum`
 
-An enum has `:values`, each with a `:value` and an (optional) `:description`.
+  An enum has `:values`, each with a `:value` and an (optional) `:description`.
 
-```clj
-{:id :order-type
- :name "Order type"
- :rendering :enum
- :values [{:value "0" :description "Purchase"}
-          {:value "1" :description "Renew"}
-          {:value "2" :description "Transfer"}
-          {:value "3" :description "Re-purchase"}
-          {:value "4" :description "Direct"}]}
+  ```clj
+  {:id :order-type
+   :name "Order type"
+   :rendering :enum
+   :values [{:value "0" :description "Purchase"}
+            {:value "1" :description "Renew"}
+            {:value "2" :description "Transfer"}
+            {:value "3" :description "Re-purchase"}
+            {:value "4" :description "Direct"}]}
+  ```
+
+### Collections of types
+
+When referring to a type, you normally just use its name as a string:
+
+```php
+'type' => 'email-status'
 ```
+
+but you can also refer to lists of types:
+
+```php
+'type' => '[voucher]'
+```
+
+and maps of types:
+
+```php
+'type' => '{subscriptionId subscription}'
+```
+
+This is then used when describing the return value on the site.
