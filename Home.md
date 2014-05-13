@@ -6,6 +6,7 @@ This wiki contains the information you need to keep our documentation up to spee
 - [... add a new endpoint?](How-do-I-add-a-new-endpoint%3F)
 - [... edit an endpoint page?](How-do-I-edit-an-endpoint-page%3F)
 - [... add links to the "See also" section?](How-do-I-add-links-to-See-also%3F)
+- [... remove an endpoint from the docs?](How-do-I-remove-an-endpoint-from-the-docs%3F)
 
 ## Troubleshooting
 
