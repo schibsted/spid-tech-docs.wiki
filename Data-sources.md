@@ -70,7 +70,3 @@ The `resources/` folder contains additional information used by tech-docs:
   Types used across many endpoints. Many types are defined inline for the
   endpoints where they are used. If a type is used in more than one endpoint,
   this is the place to define it, to enable cross-linking.
-
-- `resources/types.edn`
-
-  A collection of the simplest type definitions.
