@@ -16,7 +16,7 @@ There are a few sources for this information. Let's look at an excerpt from the 
 
 This will result in a header **Success: 200 OK**, with the description *Returns a status description* underneath. The fact that 200 means OK is stored in [`src/spid_docs/http.clj`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/http.clj).
 
-And then the `type` (in this case, `email-status`) is described from the [type definitions](Type-definitions). These can be found in [`resources/types.edn`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/resources/types.edn) and in [`resources/types/`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/resources/types/). They contain names, fields and descriptions for all types.
+And then the `type` (in this case, `email-status`) is described from the [type definitions](Type-definitions). These can be found in [`resources/types/`](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/resources/types/). They contain names, fields and descriptions for all types.
 
 ```clj
 {:id :email-status
