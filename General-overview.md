@@ -19,7 +19,7 @@ All this information is merged together and used as a basis for building the tec
 ## Documentation formats
 
 1. [Markdown](http://daringfireball.net/projects/markdown/syntax) is used for
-   articles/guides as well as most blobs of text describing. Many
+   articles/guides and other textual descriptions. Many
    [Github extensions](https://help.github.com/articles/github-flavored-markdown)
    are supported by [the parser](https://github.com/sirthias/pegdown).
 
