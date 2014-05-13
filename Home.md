@@ -1,4 +1,4 @@
-This wiki contains the information you need to keep our documentation up to speed. Or it will be, once it's done.
+This wiki contains the information you need to keep our documentation up to speed.
 
 ## How do I ...
 
