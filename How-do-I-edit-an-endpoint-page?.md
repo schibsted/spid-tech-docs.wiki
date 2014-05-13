@@ -11,3 +11,4 @@ The information presented on an endpoint page is taken from many sources. Here's
 ### Okay, so how do I ...
 
 - [... add links to the "See also" section?](How-do-I-add-links-to-See-also%3F)
+- [... update an endpoint response description?](How-do-I-update-an-endpoint-response-description%3F)
