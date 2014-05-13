@@ -1,6 +1,6 @@
 Type definitions describe objects returned from the API, like [User](http://preview-docs.spid.no/types/user/) and [Order](http://preview-docs.spid.no/types/order/).
 
-Each type has its own file in [`resources/types/`](https://github.com/spid-tech-docs/spid-tech-docs/tree/master/resources/types). The look like this:
+Each type has its own file in [`resources/types/`](https://github.com/spid-tech-docs/spid-tech-docs/tree/master/resources/types). They look like this:
 
 ```clj
 {:id :name
@@ -26,10 +26,10 @@ The `:id` is used for lookup, `:name` for presentation, and then there's the `:r
    :name "Order type"
    :rendering :enum
    :values [{:value "0" :description "Purchase"}
-            {:value "1" :description "Renew"}
-            {:value "2" :description "Transfer"}
-            {:value "3" :description "Re-purchase"}
-            {:value "4" :description "Direct"}]}
+             {:value "1" :description "Renew"}
+             {:value "2" :description "Transfer"}
+             {:value "3" :description "Re-purchase"}
+             {:value "4" :description "Direct"}]}
   ```
 
 ### Collections of types
