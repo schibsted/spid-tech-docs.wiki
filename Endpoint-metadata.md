@@ -32,7 +32,8 @@ POST /some/other/endpoint
 
 :example-params
 
-param: example-value
+param1: example-value
+param2: another example value
 ```
 
 All but `:introduction` are optional.
