@@ -30,3 +30,4 @@ This wiki contains the information you need to keep our documentation up to spee
 - [Data sources](Data-sources)
 - [Endpoint metadata](Endpoint-metadata)
 - [Type definitions](Type-definitions)
+- [Writing tips](Writing-tips)
