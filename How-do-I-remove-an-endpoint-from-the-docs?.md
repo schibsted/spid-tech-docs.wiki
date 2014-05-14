@@ -7,7 +7,7 @@ It depends. Is it removed from the API entirely, or should it just not be docume
 
 - **Not documented**
 
-  Adding it to `resources/endpoint-blacklist.edn` will remove it from the docs site. It is totally ignored.
+  Adding it to `resources/endpoint-blacklist.edn` will remove it from the docs site. It is completely ignored.
   Remember to add a description of why it shouldn't be listed.
 
 - **It's deprecated**
