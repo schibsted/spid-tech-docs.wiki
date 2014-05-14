@@ -34,7 +34,7 @@ The `:id` is used for lookup, `:name` for presentation, and then there's the `:r
 
 ### Collections of types
 
-When referring to a type, you normally just use its name as a string:
+When referring to a type in the routes file, you normally just use its name as a string:
 
 ```php
 'type' => 'email-status'
@@ -53,3 +53,13 @@ and maps of types:
 ```
 
 This is then used when describing the return value on the site.
+
+When using collection types in .edn files, the syntax is slightly different:
+
+```clj
+:type => :email-status                   ;; "Normal" object type
+:type => [:voucher]                      ;; List type
+:type => {:subscriptionId :subscription} ;; Map/object type. This means that the type is a JSON object
+                                         ;; where the property names are subscriptionIds, and the values
+                                         ;; are subscription objects
+```
