@@ -13,7 +13,7 @@ It depends. Is it removed from the API entirely, or should it just not be docume
 - **It's deprecated**
 
   In this case, we still document the endpoint, but it is removed from the front page,
-  and added to http://preview-docs.spid.no/deprecated/ instead. Just add the `deprecated` flag
+  and added to http://techdocs.spid.no/deprecated/ instead. Just add the `deprecated` flag
   to the routes file.
 
   ```
