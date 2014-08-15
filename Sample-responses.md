@@ -97,8 +97,6 @@ One example of this is `POST /user/{userId}/charge`. It is not possible to captu
 
 ## Manual dependencies
 
-TODO
+The sample response script is not fully automated, because not everything can be done through the API. Additionally, the demo account needs to be set up with the correct permissions. While hammering out the details, we had to adjust access for a few endpoints in the Kodemaker client. If this script is to be re-run against a different client or environment at a later stage, whenever something fails with a 4XY error, make sure the client has the correct permissions.
 
-## Gotchas when running sample responses
-
-TODO
+The script must be run at least twice. After the first run, you must log in with the demo user and change its status to verified. Doing this requires access to the server log where you can grab the URL from the email being sent to the user at registration. After logging in and verifying, complete a purchase with a test credit card. Then run the script again, and it should run without issues.
