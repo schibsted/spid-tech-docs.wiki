@@ -16,7 +16,7 @@ When the script is re-run, the script will only fetch previously unfetched endpo
 
 ## Regenerating/updating sample responses
 
-If you wish to regenerate the sample response for an endpoint (e.g. because the washing rules had changed), you could delete the corresponding file in `generated/sample-responses` and re-run the script. This will regenerate the sample response using the cached response and the current washing rules.
+If you wish to regenerate the sample response for an endpoint (e.g. because the washing rules have changed), you can delete the corresponding file in `generated/sample-responses` and re-run the script. This will regenerate the sample response using the cached response and the current washing rules.
 
 If you wish to regenerate **all sample responses**, simply run the script like so:
 
@@ -36,11 +36,62 @@ If you need to regenerate everything, you can run the script like so:
 lein with-profile basic generate-sample-responses :build-from-api
 ```
 
-This will attempt to refetch everything and build it all from scratch. Beware that this will most likely fail at least once. Unless you are running against a clean sandbox, many `POST` requests will fail due to conflicting data (for instance, `POST /user` will not work without changing the email address). Even if you are running against a clean sandbox, there will be errors, because some steps require manual steps in between (more on this below). In general, running with `:build-from-api` is not recommended at this point.
+This will attempt to refetch everything and build it all from scratch. This will fail at least once. Unless you are running against a clean sandbox, many `POST` requests will fail due to conflicting data (for instance, `POST /user` will not work without changing the email address). Even if you are running against a clean sandbox, there will be errors, because some steps require manual steps in between (more on this below). In general, running with `:build-from-api` is not recommended at this point.
 
-## The anatomi of `defsample`
+## The anatomy of `defsample`
 
-TODO
+The `defsample` macro has many elements, most of them optional. The basic anatomy is:
+
+```clj
+(defsample name [dep other-name]
+  GET "/path" {:params 42})
+```
+
+`name`, dependencies and parameters are all optional. A minimal `defsample` only has an HTTP method and a path:
+
+```clj
+(defsample GET "/status")
+```
+
+This will generate a sample response in the file [`generated/sample-responses/status-get.json`](https://github.com/schibsted/spid-tech-docs/blob/master/generated/sample-responses/status-get.json) (and the corresponding jsonp file).
+
+### Names and dependencies
+
+A `defsample` can be given a name. The purpose of the name is to be able to use the generated sample response as input to generate another sample response. One example of this is the "create user" sample response. A user is needed in order to generate many other sample responses, so early in `definitions.clj`, you will find this:
+
+```clj
+(defsample johndoe
+  POST "/user" {:email "john@doe.com" :displayName "John Doe" :name "John Doe"})
+```
+
+`johndoe` is an arbitrary name used for this sample. Whenever an endpoint requires a user, you can use the `johndoe` one like so:
+
+```clj
+(defsample [user johndoe]
+  GET "/user/{userId}/transactions" {:userId (:userId user)})
+```
+
+The parameter definition in this case should be read as "bind the result of the sample response `johndoe` to the local name `user`", much like a `let` form. The params use regular Clojure code to select the `:userId` from that user and use that as a parameter when getting all transactions for a user.
+
+Some endpoints even have both a name and dependencies. That simply means that they both depend on previously generated data as input, and that other endpoints depend on the result of them. An example is fetching all orders from a user:
+
+```clj
+(defsample johndoes-orders [user johndoe]
+  GET "/user/{userId}/orders" {:userId (:userId user)})
+```
+
+Both the user and their orders are used to look up an order for a specific order:
+
+```clj
+(defsample [user johndoe
+            orders johndoes-orders]
+  GET "/user/{userId}/order/{orderId}" {:userId (:userId user)
+                                        :orderId (:orderId (first (vals orders)))})
+```
+
+### Multiple samples for the same endpoint
+
+Note that some endpoints have multiple sample responses defined. When this is the case, only the first one will actually generate a sample response to display on the endpoint page. Any duplicates are solely used as input to other `deftype`s. 
 
 ## Manual dependencies
 
