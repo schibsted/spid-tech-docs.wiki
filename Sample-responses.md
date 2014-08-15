@@ -91,7 +91,9 @@ Both the user and their orders are used to look up an order for a specific order
 
 ### Multiple samples for the same endpoint
 
-Note that some endpoints have multiple sample responses defined. When this is the case, only the first one will actually generate a sample response to display on the endpoint page. Any duplicates are solely used as input to other `deftype`s. 
+Note that some endpoints have multiple sample responses defined. When this is the case, only the first one will actually generate a sample response to display on the endpoint page. Any duplicates are solely used as input to other `deftype`s.
+
+One example of this is `POST /user/{userId}/charge`. It is not possible to capture, complete AND cancel the same order. For this reason, the charge endpoint is used several times in `definitions.clj` in order to create input to the endpoints that capture, cancel and complete orders.
 
 ## Manual dependencies
 
