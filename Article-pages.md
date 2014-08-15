@@ -37,7 +37,7 @@ Something about PHP in here.
 
 Something about Java in here
 
-## /:tabs
+## :/tabs
 ```
 
 Note that the sub-headings must be one level below the tabs heading,
