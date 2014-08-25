@@ -9,3 +9,5 @@ Once your new endpoint is in the routes-file and available on staging, run:
 in the tech-docs repo.
 
 Once that is done tho, you might want to add more information. See [How do I edit an endpoint page?](How-do-I-edit-an-endpoint-page%3F)
+
+**NB!** The endpoint cache built with `./import-endpoints.sh` is the authoritative source for endpoints. If you simply add a markdown file in `resources/endpoints/`, it will not be used by the app until a corresponding entry is added to `routes.api.2.php` and imported into the docs as described above.
