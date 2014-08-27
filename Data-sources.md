@@ -9,7 +9,7 @@ Data for the documentation site is pulled from several sources. Here's an overvi
 
 - **Each endpoint**
 
-  Running `lein generate-sample-responses` runs through [a script](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/sample_responses/definitions.clj) of requests to the staging server, collecting sample responses to display in the examples. The data is washed of sensitive data.
+  Running `lein generate-sample-responses` runs through [a script](https://github.com/spid-tech-docs/spid-tech-docs/blob/master/src/spid_docs/sample_responses/definitions.clj) of requests to the core API's staging server, collecting sample responses to display in the examples. The data is washed of sensitive data.
 
 ### The working examples:
 
