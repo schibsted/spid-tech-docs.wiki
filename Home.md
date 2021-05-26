@@ -1,5 +1,5 @@
 This wiki contains the information you need to keep our documentation up to speed.
-You might also want to check out [a summary of this wiki in presentation form](http://schibsted.github.io/spid-tech-docs/), or even [a video of that presentation](https://www.dropbox.com/s/emdevcfd7u79jae/tech-docs.mp4).
+You might also want to check out [a summary of this wiki in presentation form](http://schibsted.github.io/spid-tech-docs/), or even [a video of that presentation](https://www.dropbox.com/s/emdevcfd7u79jae/tech-docs.mp4). test
 
 ## How do I ...
 
